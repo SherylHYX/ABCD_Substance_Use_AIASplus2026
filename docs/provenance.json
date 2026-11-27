@@ -1,0 +1,13 @@
+{
+  "title": "Longitudinal and Graph-Augmented Prediction of Adolescent Substance Use Onset in the ABCD Study",
+  "authors": [
+    "Yixuan He",
+    "Jinni Su",
+    "Yun Kang"
+  ],
+  "conference": "AIAS+ 2026",
+  "reference_model_results": 960,
+  "reference_results_checksums": "reference_checksums.json",
+  "synthetic_fixture": "tests/real_format.csv",
+  "synthetic_fixture_sha256": "c7d5629e4db5053c80e3ec9209dea3c9099c2e4bc47b83f0ffa54c134b984932"
+}

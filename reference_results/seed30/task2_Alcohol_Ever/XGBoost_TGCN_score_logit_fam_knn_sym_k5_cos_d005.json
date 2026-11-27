@@ -1,0 +1,20 @@
+{
+  "XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/auc_roc": 0.8214131397507101,
+  "XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/auc_pr": 0.6922785557042126,
+  "XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/bal_acc": 0.7404664529678346,
+  "XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/f1_macro": 0.7206652738320867,
+  "feature_importance": {
+    "xgb_temporal": 0.7327475081060165,
+    "tgcn_fam": 0.4920679546710174,
+    "tgcn_knn_sym_k5": 0.1253227633948626,
+    "tgcn_cos_d005": 0.04479750616914402
+  },
+  "stack_features": [
+    "xgb_temporal",
+    "tgcn_fam",
+    "tgcn_knn_sym_k5",
+    "tgcn_cos_d005"
+  ],
+  "meta_train_split": "validation",
+  "note": "Score-level stacker: graph inputs are T-GCN risk scores, not embeddings."
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the associated AIAS+ 2026 paper when using this code or its aggregate results."
+type: software
+title: "Longitudinal and Graph-Augmented Prediction of Adolescent Substance Use Onset in the ABCD Study"
+authors:
+  - family-names: He
+    given-names: Yixuan
+  - family-names: Su
+    given-names: Jinni
+  - family-names: Kang
+    given-names: Yun
+date-released: 2026-11-27
+repository-code: "https://github.com/SherylHYX/ABCD_Substance_Use_AIASplus2026"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Longitudinal and Graph-Augmented Prediction of Adolescent Substance Use Onset in the ABCD Study"
+  authors:
+    - family-names: He
+      given-names: Yixuan
+    - family-names: Su
+      given-names: Jinni
+    - family-names: Kang
+      given-names: Yun
+  year: 2026
+  conference:
+    name: "Chen Institute Symposium for AI Advancing Science and Society (AIAS+)"

@@ -1,0 +1,87 @@
+# ============================================================
+#  ABCD Study  —  Substance-Use Onset Prediction Config
+# ============================================================
+
+# ── Neural model training ────────────────────────────────────────────────────
+training:
+  batch_size:    256       # larger batch for real ABCD (~10 000 individuals)
+  n_epochs:      1000
+  learning_rate: 0.001
+  weight_decay:  0.0001
+  train_ratio:   0.70
+  val_ratio:     0.15
+  device:        cuda       # set to "cuda" if GPU available
+  patience:      200        # early-stopping patience (epochs without val improvement)
+
+# ── GNN model architecture ───────────────────────────────────────────────────
+models:
+  gnn:
+    hidden_dim:   64
+    n_gcn_layers: 2
+    dropout:      0.1
+
+# ── Output directory ─────────────────────────────────────────────────────────
+output_dir: results/substance_onset
+
+# ── ABCD CSV column names and preprocessing ──────────────────────────────────
+abcd_data:
+
+  # Required column names
+  id_col:     "participant_id"
+  time_col:   "session_id"           # integer 1–10
+
+  # Outcome columns (Substance_Ever = union of all three, derived automatically)
+  y_col:    "AlcoholSips_Ever"        # backward-compat single-Y
+  y_cols:                             # all three primary outcomes
+    - "AlcoholSips_Ever"
+    - "Alcohol_Ever"
+    - "Marijuana_Ever"
+
+  # Feature auto-detection
+  # Z-features (continuous, FIML-imputed): columns starting with feature_prefix
+  feature_cols:   null
+  feature_prefix: "Z"
+  # Demographic features (binary indicators, carry-forward from baseline, no FIML)
+  # All columns starting with demo_prefix are included EXCEPT those in demo_exclude.
+  # Exclude Demograph_NonHispanic_White to avoid perfect multicollinearity with the
+  # remaining race/ethnicity indicator columns.
+  demo_prefix:  "Demograph_"
+  demo_exclude:
+    - "Demograph_NonHispanic_White"
+
+  # ID columns used for graph construction
+  school_col: "ab_g_dyn__design_id__school"
+  site_col:   "ab_g_dyn__design_site"
+  family_col: "ab_g_stc__design_id__fam"
+  id_missing_values: ["na", "n/a", "nan", "none", "null", "missing", "unknown", "unk", ".", "-", "--"]
+  id_graph_max_group_size:
+    fam: 25          # Treat larger family-ID groups as missing placeholders
+
+  # Missing-value handling (FIML imputation, Z* features only)
+  max_miss_frac: 0.80        # initial full-data screen, then Task 1 fold screen
+
+  # Graph construction (used when no pre-built graphs are found in graph_dir)
+  graph_method:  "school"    # "knn" | "knn_sym" | "cosine" | "school" | "site" | "fam" |
+                             # "school_site" | "school_fam" | "site_fam" |
+                             # "school_site_fam" | "none"
+  knn_k:         10
+  graph_density: 0.01
+
+  # Wave / session handling
+  baseline_time: 1           # session_id treated as baseline (Task 1 input)
+  max_time:      10          # maximum session_id (sessions 1–10)
+  seed: 42
+
+# ── Experiment settings ───────────────────────────────────────────────────────
+# Outcomes to evaluate (Substance_Ever always added; override with --y-cols)
+run_y_cols:
+  - "AlcoholSips_Ever"
+  - "Alcohol_Ever"
+  - "Marijuana_Ever"
+  - "Substance_Ever"
+
+tasks: [1, 2]              # Task 1: baseline→latest   Task 2: sequential→latest
+seeds: [0, 10, 20, 30, 40] # 5 random seeds per model
+
+# All generated graphs belong to this run's output directory.
+graph_dir: "results/substance_onset/graphs"

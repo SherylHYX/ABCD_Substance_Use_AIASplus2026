@@ -1,0 +1,965 @@
+{
+  "source": "Paper Tables 1\u20135. Expected values independently extracted or transcribed for table verification. SD is sample SD (ddof=1).",
+  "values": {
+    "table1/ElasticNet/AlcoholSips_Ever": [
+      0.684,
+      0.008
+    ],
+    "table1/ElasticNet/Alcohol_Ever": [
+      0.68,
+      0.014
+    ],
+    "table1/ElasticNet/Marijuana_Ever": [
+      0.638,
+      0.005
+    ],
+    "table1/ElasticNet/Substance_Ever": [
+      0.669,
+      0.011
+    ],
+    "table1/RandomForest/AlcoholSips_Ever": [
+      0.703,
+      0.007
+    ],
+    "table1/RandomForest/Alcohol_Ever": [
+      0.691,
+      0.015
+    ],
+    "table1/RandomForest/Marijuana_Ever": [
+      0.643,
+      0.007
+    ],
+    "table1/RandomForest/Substance_Ever": [
+      0.695,
+      0.013
+    ],
+    "table1/XGBoost/AlcoholSips_Ever": [
+      0.706,
+      0.008
+    ],
+    "table1/XGBoost/Alcohol_Ever": [
+      0.691,
+      0.016
+    ],
+    "table1/XGBoost/Marijuana_Ever": [
+      0.642,
+      0.005
+    ],
+    "table1/XGBoost/Substance_Ever": [
+      0.694,
+      0.014
+    ],
+    "table1/MLP/AlcoholSips_Ever": [
+      0.689,
+      0.013
+    ],
+    "table1/MLP/Alcohol_Ever": [
+      0.672,
+      0.015
+    ],
+    "table1/MLP/Marijuana_Ever": [
+      0.623,
+      0.004
+    ],
+    "table1/MLP/Substance_Ever": [
+      0.677,
+      0.015
+    ],
+    "table1/GCN_fam/AlcoholSips_Ever": [
+      0.694,
+      0.012
+    ],
+    "table1/GCN_fam/Alcohol_Ever": [
+      0.658,
+      0.067
+    ],
+    "table1/GCN_fam/Marijuana_Ever": [
+      0.608,
+      0.065
+    ],
+    "table1/GCN_fam/Substance_Ever": [
+      0.684,
+      0.017
+    ],
+    "table1/GCN_school/AlcoholSips_Ever": [
+      0.68,
+      0.015
+    ],
+    "table1/GCN_school/Alcohol_Ever": [
+      0.671,
+      0.011
+    ],
+    "table1/GCN_school/Marijuana_Ever": [
+      0.591,
+      0.072
+    ],
+    "table1/GCN_school/Substance_Ever": [
+      0.675,
+      0.019
+    ],
+    "table1/GCN_knn_sym_k5/AlcoholSips_Ever": [
+      0.683,
+      0.016
+    ],
+    "table1/GCN_knn_sym_k5/Alcohol_Ever": [
+      0.632,
+      0.049
+    ],
+    "table1/GCN_knn_sym_k5/Marijuana_Ever": [
+      0.591,
+      0.05
+    ],
+    "table1/GCN_knn_sym_k5/Substance_Ever": [
+      0.672,
+      0.019
+    ],
+    "table1/GCN_cos_d005/AlcoholSips_Ever": [
+      0.68,
+      0.012
+    ],
+    "table1/GCN_cos_d005/Alcohol_Ever": [
+      0.631,
+      0.037
+    ],
+    "table1/GCN_cos_d005/Marijuana_Ever": [
+      0.574,
+      0.041
+    ],
+    "table1/GCN_cos_d005/Substance_Ever": [
+      0.662,
+      0.013
+    ],
+    "table2/LSTM/AlcoholSips_Ever": [
+      0.781,
+      0.007
+    ],
+    "table2/LSTM/Alcohol_Ever": [
+      0.8,
+      0.007
+    ],
+    "table2/LSTM/Marijuana_Ever": [
+      0.795,
+      0.016
+    ],
+    "table2/LSTM/Substance_Ever": [
+      0.784,
+      0.016
+    ],
+    "table2/GRU/AlcoholSips_Ever": [
+      0.788,
+      0.007
+    ],
+    "table2/GRU/Alcohol_Ever": [
+      0.808,
+      0.01
+    ],
+    "table2/GRU/Marijuana_Ever": [
+      0.808,
+      0.012
+    ],
+    "table2/GRU/Substance_Ever": [
+      0.793,
+      0.015
+    ],
+    "table2/XGBoost-temporal/AlcoholSips_Ever": [
+      0.792,
+      0.011
+    ],
+    "table2/XGBoost-temporal/Alcohol_Ever": [
+      0.819,
+      0.007
+    ],
+    "table2/XGBoost-temporal/Marijuana_Ever": [
+      0.813,
+      0.013
+    ],
+    "table2/XGBoost-temporal/Substance_Ever": [
+      0.797,
+      0.016
+    ],
+    "table2/TGCN_school/AlcoholSips_Ever": [
+      0.742,
+      0.007
+    ],
+    "table2/TGCN_school/Alcohol_Ever": [
+      0.752,
+      0.008
+    ],
+    "table2/TGCN_school/Marijuana_Ever": [
+      0.735,
+      0.007
+    ],
+    "table2/TGCN_school/Substance_Ever": [
+      0.742,
+      0.01
+    ],
+    "table2/TGCN_site/AlcoholSips_Ever": [
+      0.644,
+      0.016
+    ],
+    "table2/TGCN_site/Alcohol_Ever": [
+      0.639,
+      0.018
+    ],
+    "table2/TGCN_site/Marijuana_Ever": [
+      0.533,
+      0.053
+    ],
+    "table2/TGCN_site/Substance_Ever": [
+      0.649,
+      0.018
+    ],
+    "table2/TGCN_fam/AlcoholSips_Ever": [
+      0.776,
+      0.006
+    ],
+    "table2/TGCN_fam/Alcohol_Ever": [
+      0.792,
+      0.008
+    ],
+    "table2/TGCN_fam/Marijuana_Ever": [
+      0.792,
+      0.016
+    ],
+    "table2/TGCN_fam/Substance_Ever": [
+      0.779,
+      0.016
+    ],
+    "table2/TGCN_school_site/AlcoholSips_Ever": [
+      0.651,
+      0.016
+    ],
+    "table2/TGCN_school_site/Alcohol_Ever": [
+      0.655,
+      0.02
+    ],
+    "table2/TGCN_school_site/Marijuana_Ever": [
+      0.595,
+      0.014
+    ],
+    "table2/TGCN_school_site/Substance_Ever": [
+      0.654,
+      0.019
+    ],
+    "table2/TGCN_school_fam/AlcoholSips_Ever": [
+      0.74,
+      0.006
+    ],
+    "table2/TGCN_school_fam/Alcohol_Ever": [
+      0.748,
+      0.006
+    ],
+    "table2/TGCN_school_fam/Marijuana_Ever": [
+      0.735,
+      0.006
+    ],
+    "table2/TGCN_school_fam/Substance_Ever": [
+      0.74,
+      0.011
+    ],
+    "table2/TGCN_site_fam/AlcoholSips_Ever": [
+      0.644,
+      0.015
+    ],
+    "table2/TGCN_site_fam/Alcohol_Ever": [
+      0.639,
+      0.02
+    ],
+    "table2/TGCN_site_fam/Marijuana_Ever": [
+      0.533,
+      0.053
+    ],
+    "table2/TGCN_site_fam/Substance_Ever": [
+      0.648,
+      0.02
+    ],
+    "table2/TGCN_school_site_fam/AlcoholSips_Ever": [
+      0.653,
+      0.017
+    ],
+    "table2/TGCN_school_site_fam/Alcohol_Ever": [
+      0.654,
+      0.021
+    ],
+    "table2/TGCN_school_site_fam/Marijuana_Ever": [
+      0.596,
+      0.018
+    ],
+    "table2/TGCN_school_site_fam/Substance_Ever": [
+      0.654,
+      0.022
+    ],
+    "table2/TGCN_knn_k5/AlcoholSips_Ever": [
+      0.72,
+      0.018
+    ],
+    "table2/TGCN_knn_k5/Alcohol_Ever": [
+      0.729,
+      0.008
+    ],
+    "table2/TGCN_knn_k5/Marijuana_Ever": [
+      0.7,
+      0.006
+    ],
+    "table2/TGCN_knn_k5/Substance_Ever": [
+      0.716,
+      0.017
+    ],
+    "table2/TGCN_knn_k10/AlcoholSips_Ever": [
+      0.713,
+      0.018
+    ],
+    "table2/TGCN_knn_k10/Alcohol_Ever": [
+      0.713,
+      0.012
+    ],
+    "table2/TGCN_knn_k10/Marijuana_Ever": [
+      0.675,
+      0.014
+    ],
+    "table2/TGCN_knn_k10/Substance_Ever": [
+      0.711,
+      0.022
+    ],
+    "table2/TGCN_knn_k20/AlcoholSips_Ever": [
+      0.71,
+      0.018
+    ],
+    "table2/TGCN_knn_k20/Alcohol_Ever": [
+      0.704,
+      0.01
+    ],
+    "table2/TGCN_knn_k20/Marijuana_Ever": [
+      0.659,
+      0.011
+    ],
+    "table2/TGCN_knn_k20/Substance_Ever": [
+      0.707,
+      0.021
+    ],
+    "table2/TGCN_knn_sym_k5/AlcoholSips_Ever": [
+      0.757,
+      0.011
+    ],
+    "table2/TGCN_knn_sym_k5/Alcohol_Ever": [
+      0.77,
+      0.013
+    ],
+    "table2/TGCN_knn_sym_k5/Marijuana_Ever": [
+      0.759,
+      0.007
+    ],
+    "table2/TGCN_knn_sym_k5/Substance_Ever": [
+      0.757,
+      0.017
+    ],
+    "table2/TGCN_knn_sym_k10/AlcoholSips_Ever": [
+      0.753,
+      0.012
+    ],
+    "table2/TGCN_knn_sym_k10/Alcohol_Ever": [
+      0.757,
+      0.014
+    ],
+    "table2/TGCN_knn_sym_k10/Marijuana_Ever": [
+      0.748,
+      0.007
+    ],
+    "table2/TGCN_knn_sym_k10/Substance_Ever": [
+      0.757,
+      0.02
+    ],
+    "table2/TGCN_knn_sym_k20/AlcoholSips_Ever": [
+      0.741,
+      0.016
+    ],
+    "table2/TGCN_knn_sym_k20/Alcohol_Ever": [
+      0.742,
+      0.014
+    ],
+    "table2/TGCN_knn_sym_k20/Marijuana_Ever": [
+      0.727,
+      0.008
+    ],
+    "table2/TGCN_knn_sym_k20/Substance_Ever": [
+      0.737,
+      0.024
+    ],
+    "table2/TGCN_cos_d005/AlcoholSips_Ever": [
+      0.716,
+      0.008
+    ],
+    "table2/TGCN_cos_d005/Alcohol_Ever": [
+      0.714,
+      0.015
+    ],
+    "table2/TGCN_cos_d005/Marijuana_Ever": [
+      0.691,
+      0.016
+    ],
+    "table2/TGCN_cos_d005/Substance_Ever": [
+      0.707,
+      0.017
+    ],
+    "table2/TGCN_cos_d01/AlcoholSips_Ever": [
+      0.712,
+      0.01
+    ],
+    "table2/TGCN_cos_d01/Alcohol_Ever": [
+      0.713,
+      0.011
+    ],
+    "table2/TGCN_cos_d01/Marijuana_Ever": [
+      0.687,
+      0.017
+    ],
+    "table2/TGCN_cos_d01/Substance_Ever": [
+      0.702,
+      0.021
+    ],
+    "table2/TGCN_cos_d05/AlcoholSips_Ever": [
+      0.727,
+      0.007
+    ],
+    "table2/TGCN_cos_d05/Alcohol_Ever": [
+      0.732,
+      0.011
+    ],
+    "table2/TGCN_cos_d05/Marijuana_Ever": [
+      0.717,
+      0.009
+    ],
+    "table2/TGCN_cos_d05/Substance_Ever": [
+      0.738,
+      0.021
+    ],
+    "table2/TGCN_cos_d1/AlcoholSips_Ever": [
+      0.744,
+      0.007
+    ],
+    "table2/TGCN_cos_d1/Alcohol_Ever": [
+      0.754,
+      0.011
+    ],
+    "table2/TGCN_cos_d1/Marijuana_Ever": [
+      0.744,
+      0.009
+    ],
+    "table2/TGCN_cos_d1/Substance_Ever": [
+      0.766,
+      0.014
+    ],
+    "table2/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/AlcoholSips_Ever": [
+      0.796,
+      0.01
+    ],
+    "table2/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/Alcohol_Ever": [
+      0.822,
+      0.007
+    ],
+    "table2/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/Marijuana_Ever": [
+      0.819,
+      0.014
+    ],
+    "table2/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/Substance_Ever": [
+      0.802,
+      0.017
+    ],
+    "table2/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/AlcoholSips_Ever": [
+      0.794,
+      0.009
+    ],
+    "table2/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/Alcohol_Ever": [
+      0.82,
+      0.008
+    ],
+    "table2/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/Marijuana_Ever": [
+      0.815,
+      0.014
+    ],
+    "table2/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/Substance_Ever": [
+      0.801,
+      0.017
+    ],
+    "table2/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/AlcoholSips_Ever": [
+      0.786,
+      0.009
+    ],
+    "table2/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/Alcohol_Ever": [
+      0.804,
+      0.009
+    ],
+    "table2/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/Marijuana_Ever": [
+      0.8,
+      0.017
+    ],
+    "table2/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/Substance_Ever": [
+      0.79,
+      0.016
+    ],
+    "table3/LSTM/AlcoholSips_Ever": [
+      0.813,
+      0.006
+    ],
+    "table3/LSTM/Alcohol_Ever": [
+      0.661,
+      0.017
+    ],
+    "table3/LSTM/Marijuana_Ever": [
+      0.617,
+      0.026
+    ],
+    "table3/LSTM/Substance_Ever": [
+      0.845,
+      0.012
+    ],
+    "table3/GRU/AlcoholSips_Ever": [
+      0.82,
+      0.006
+    ],
+    "table3/GRU/Alcohol_Ever": [
+      0.673,
+      0.019
+    ],
+    "table3/GRU/Marijuana_Ever": [
+      0.633,
+      0.022
+    ],
+    "table3/GRU/Substance_Ever": [
+      0.853,
+      0.012
+    ],
+    "table3/XGBoost-temporal/AlcoholSips_Ever": [
+      0.821,
+      0.01
+    ],
+    "table3/XGBoost-temporal/Alcohol_Ever": [
+      0.687,
+      0.017
+    ],
+    "table3/XGBoost-temporal/Marijuana_Ever": [
+      0.634,
+      0.025
+    ],
+    "table3/XGBoost-temporal/Substance_Ever": [
+      0.856,
+      0.014
+    ],
+    "table3/TGCN_fam/AlcoholSips_Ever": [
+      0.808,
+      0.004
+    ],
+    "table3/TGCN_fam/Alcohol_Ever": [
+      0.651,
+      0.016
+    ],
+    "table3/TGCN_fam/Marijuana_Ever": [
+      0.611,
+      0.035
+    ],
+    "table3/TGCN_fam/Substance_Ever": [
+      0.841,
+      0.013
+    ],
+    "table3/TGCN_school/AlcoholSips_Ever": [
+      0.767,
+      0.008
+    ],
+    "table3/TGCN_school/Alcohol_Ever": [
+      0.585,
+      0.029
+    ],
+    "table3/TGCN_school/Marijuana_Ever": [
+      0.515,
+      0.026
+    ],
+    "table3/TGCN_school/Substance_Ever": [
+      0.804,
+      0.012
+    ],
+    "table3/TGCN_knn_sym_k5/AlcoholSips_Ever": [
+      0.789,
+      0.01
+    ],
+    "table3/TGCN_knn_sym_k5/Alcohol_Ever": [
+      0.614,
+      0.017
+    ],
+    "table3/TGCN_knn_sym_k5/Marijuana_Ever": [
+      0.567,
+      0.022
+    ],
+    "table3/TGCN_knn_sym_k5/Substance_Ever": [
+      0.824,
+      0.014
+    ],
+    "table3/TGCN_cos_d005/AlcoholSips_Ever": [
+      0.753,
+      0.005
+    ],
+    "table3/TGCN_cos_d005/Alcohol_Ever": [
+      0.553,
+      0.024
+    ],
+    "table3/TGCN_cos_d005/Marijuana_Ever": [
+      0.47,
+      0.021
+    ],
+    "table3/TGCN_cos_d005/Substance_Ever": [
+      0.768,
+      0.009
+    ],
+    "table3/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/AlcoholSips_Ever": [
+      0.826,
+      0.009
+    ],
+    "table3/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/Alcohol_Ever": [
+      0.697,
+      0.017
+    ],
+    "table3/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/Marijuana_Ever": [
+      0.646,
+      0.03
+    ],
+    "table3/XGBoost_TGCN_score_logit_fam_knn_sym_k5_cos_d005/Substance_Ever": [
+      0.86,
+      0.015
+    ],
+    "table3/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/AlcoholSips_Ever": [
+      0.821,
+      0.007
+    ],
+    "table3/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/Alcohol_Ever": [
+      0.689,
+      0.021
+    ],
+    "table3/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/Marijuana_Ever": [
+      0.638,
+      0.034
+    ],
+    "table3/XGBoost_TGCN_score_xgb_fam_knn_sym_k5_cos_d005/Substance_Ever": [
+      0.858,
+      0.013
+    ],
+    "table3/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/AlcoholSips_Ever": [
+      0.818,
+      0.006
+    ],
+    "table3/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/Alcohol_Ever": [
+      0.67,
+      0.022
+    ],
+    "table3/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/Marijuana_Ever": [
+      0.621,
+      0.034
+    ],
+    "table3/XGBoost_TGCN_augmented_fam_knn_sym_k5_cos_d005/Substance_Ever": [
+      0.851,
+      0.015
+    ],
+    "table4/TGCN_one_graph_fam/auc_roc/AlcoholSips_Ever": 0.774,
+    "table4/TGCN_one_graph_fam/auc_roc/Alcohol_Ever": 0.79,
+    "table4/TGCN_one_graph_fam/auc_roc/Marijuana_Ever": 0.788,
+    "table4/TGCN_one_graph_fam/auc_roc/Substance_Ever": 0.776,
+    "table4/TGCN_one_graph_fam/auc_pr/AlcoholSips_Ever": 0.804,
+    "table4/TGCN_one_graph_fam/auc_pr/Alcohol_Ever": 0.646,
+    "table4/TGCN_one_graph_fam/auc_pr/Marijuana_Ever": 0.602,
+    "table4/TGCN_one_graph_fam/auc_pr/Substance_Ever": 0.838,
+    "table4/TGCN_fam/auc_roc/AlcoholSips_Ever": 0.776,
+    "table4/TGCN_fam/auc_roc/Alcohol_Ever": 0.792,
+    "table4/TGCN_fam/auc_roc/Marijuana_Ever": 0.792,
+    "table4/TGCN_fam/auc_roc/Substance_Ever": 0.779,
+    "table4/TGCN_fam/auc_pr/AlcoholSips_Ever": 0.808,
+    "table4/TGCN_fam/auc_pr/Alcohol_Ever": 0.651,
+    "table4/TGCN_fam/auc_pr/Marijuana_Ever": 0.611,
+    "table4/TGCN_fam/auc_pr/Substance_Ever": 0.841,
+    "table4/TGCN_one_graph_school/auc_roc/AlcoholSips_Ever": 0.71,
+    "table4/TGCN_one_graph_school/auc_roc/Alcohol_Ever": 0.694,
+    "table4/TGCN_one_graph_school/auc_roc/Marijuana_Ever": 0.682,
+    "table4/TGCN_one_graph_school/auc_roc/Substance_Ever": 0.701,
+    "table4/TGCN_one_graph_school/auc_pr/AlcoholSips_Ever": 0.743,
+    "table4/TGCN_one_graph_school/auc_pr/Alcohol_Ever": 0.525,
+    "table4/TGCN_one_graph_school/auc_pr/Marijuana_Ever": 0.456,
+    "table4/TGCN_one_graph_school/auc_pr/Substance_Ever": 0.775,
+    "table4/TGCN_school/auc_roc/AlcoholSips_Ever": 0.742,
+    "table4/TGCN_school/auc_roc/Alcohol_Ever": 0.752,
+    "table4/TGCN_school/auc_roc/Marijuana_Ever": 0.735,
+    "table4/TGCN_school/auc_roc/Substance_Ever": 0.742,
+    "table4/TGCN_school/auc_pr/AlcoholSips_Ever": 0.767,
+    "table4/TGCN_school/auc_pr/Alcohol_Ever": 0.585,
+    "table4/TGCN_school/auc_pr/Marijuana_Ever": 0.515,
+    "table4/TGCN_school/auc_pr/Substance_Ever": 0.804,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_roc/AlcoholSips_Ever": 0.712,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_roc/Alcohol_Ever": 0.7,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_roc/Marijuana_Ever": 0.677,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_roc/Substance_Ever": 0.707,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_pr/AlcoholSips_Ever": 0.737,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_pr/Alcohol_Ever": 0.522,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_pr/Marijuana_Ever": 0.456,
+    "table4/TGCN_one_graph_knn_sym_k5/auc_pr/Substance_Ever": 0.777,
+    "table4/TGCN_knn_sym_k5/auc_roc/AlcoholSips_Ever": 0.757,
+    "table4/TGCN_knn_sym_k5/auc_roc/Alcohol_Ever": 0.77,
+    "table4/TGCN_knn_sym_k5/auc_roc/Marijuana_Ever": 0.759,
+    "table4/TGCN_knn_sym_k5/auc_roc/Substance_Ever": 0.757,
+    "table4/TGCN_knn_sym_k5/auc_pr/AlcoholSips_Ever": 0.789,
+    "table4/TGCN_knn_sym_k5/auc_pr/Alcohol_Ever": 0.614,
+    "table4/TGCN_knn_sym_k5/auc_pr/Marijuana_Ever": 0.567,
+    "table4/TGCN_knn_sym_k5/auc_pr/Substance_Ever": 0.824,
+    "table4/TGCN_one_graph_cos_d005/auc_roc/AlcoholSips_Ever": 0.693,
+    "table4/TGCN_one_graph_cos_d005/auc_roc/Alcohol_Ever": 0.671,
+    "table4/TGCN_one_graph_cos_d005/auc_roc/Marijuana_Ever": 0.641,
+    "table4/TGCN_one_graph_cos_d005/auc_roc/Substance_Ever": 0.682,
+    "table4/TGCN_one_graph_cos_d005/auc_pr/AlcoholSips_Ever": 0.71,
+    "table4/TGCN_one_graph_cos_d005/auc_pr/Alcohol_Ever": 0.475,
+    "table4/TGCN_one_graph_cos_d005/auc_pr/Marijuana_Ever": 0.409,
+    "table4/TGCN_one_graph_cos_d005/auc_pr/Substance_Ever": 0.75,
+    "table4/TGCN_cos_d005/auc_roc/AlcoholSips_Ever": 0.716,
+    "table4/TGCN_cos_d005/auc_roc/Alcohol_Ever": 0.714,
+    "table4/TGCN_cos_d005/auc_roc/Marijuana_Ever": 0.691,
+    "table4/TGCN_cos_d005/auc_roc/Substance_Ever": 0.707,
+    "table4/TGCN_cos_d005/auc_pr/AlcoholSips_Ever": 0.753,
+    "table4/TGCN_cos_d005/auc_pr/Alcohol_Ever": 0.553,
+    "table4/TGCN_cos_d005/auc_pr/Marijuana_Ever": 0.47,
+    "table4/TGCN_cos_d005/auc_pr/Substance_Ever": 0.768,
+    "table5/task1/AlcoholSips_Ever": {
+      "domains": [
+        [
+          "Demographic (Z)",
+          0.136
+        ],
+        [
+          "Structural",
+          0.1
+        ],
+        [
+          "Neighborhood",
+          0.085
+        ]
+      ],
+      "features": [
+        [
+          "ZCultural_Religion_AlcoholRules",
+          0.237
+        ],
+        [
+          "ZDemograph_ChildAge",
+          0.19
+        ],
+        [
+          "ZState_ImmigrationBias",
+          0.178
+        ]
+      ]
+    },
+    "table5/task1/Alcohol_Ever": {
+      "domains": [
+        [
+          "Demographic (Z)",
+          0.178
+        ],
+        [
+          "Neighborhood",
+          0.101
+        ],
+        [
+          "Cultural",
+          0.08
+        ]
+      ],
+      "features": [
+        [
+          "ZDemograph_ChildAge",
+          0.331
+        ],
+        [
+          "ZCultural_Religion_AlcoholRules",
+          0.212
+        ],
+        [
+          "Demograph_NonHispanic_Black",
+          0.16
+        ]
+      ]
+    },
+    "table5/task1/Marijuana_Ever": {
+      "domains": [
+        [
+          "Demographic (Z)",
+          0.155
+        ],
+        [
+          "Neighborhood",
+          0.096
+        ],
+        [
+          "Family",
+          0.075
+        ]
+      ],
+      "features": [
+        [
+          "ZDemograph_ChildAge",
+          0.254
+        ],
+        [
+          "ZCultural__value_Religion_p",
+          0.18
+        ],
+        [
+          "ZDemograph_ParentEducation",
+          0.108
+        ]
+      ]
+    },
+    "table5/task1/Substance_Ever": {
+      "domains": [
+        [
+          "Demographic (Z)",
+          0.14
+        ],
+        [
+          "Structural",
+          0.107
+        ],
+        [
+          "Neighborhood",
+          0.085
+        ]
+      ],
+      "features": [
+        [
+          "ZCultural_Religion_AlcoholRules",
+          0.236
+        ],
+        [
+          "ZDemograph_ChildAge",
+          0.23
+        ],
+        [
+          "ZState_ImmigrationBias",
+          0.179
+        ]
+      ]
+    },
+    "table5/task2/AlcoholSips_Ever": {
+      "domains": [
+        [
+          "Other",
+          0.03
+        ],
+        [
+          "Demographic (Z)",
+          0.024
+        ],
+        [
+          "Individual",
+          0.017
+        ]
+      ],
+      "features": [
+        [
+          "Zpeer_friends_deviant_t8",
+          0.218
+        ],
+        [
+          "ZIndividual_ExternalizingProblems_t8",
+          0.201
+        ],
+        [
+          "ZDemograph_ChildAge_t8",
+          0.181
+        ]
+      ]
+    },
+    "table5/task2/Alcohol_Ever": {
+      "domains": [
+        [
+          "Other",
+          0.044
+        ],
+        [
+          "Demographic (Z)",
+          0.033
+        ],
+        [
+          "Individual",
+          0.019
+        ]
+      ],
+      "features": [
+        [
+          "Zpeer_friends_deviant_t8",
+          0.376
+        ],
+        [
+          "ZDemograph_ChildAge_t8",
+          0.329
+        ],
+        [
+          "ZDemograph_ChildAge_t6",
+          0.184
+        ]
+      ]
+    },
+    "table5/task2/Marijuana_Ever": {
+      "domains": [
+        [
+          "Other",
+          0.064
+        ],
+        [
+          "Demographic (Z)",
+          0.027
+        ],
+        [
+          "Peer",
+          0.024
+        ]
+      ],
+      "features": [
+        [
+          "Zpeer_friends_deviant_t8",
+          0.483
+        ],
+        [
+          "ZDemograph_ChildAge_t8",
+          0.303
+        ],
+        [
+          "ZIndividual_ExternalizingProblems_t7",
+          0.22
+        ]
+      ]
+    },
+    "table5/task2/Substance_Ever": {
+      "domains": [
+        [
+          "Other",
+          0.036
+        ],
+        [
+          "Demographic (Z)",
+          0.025
+        ],
+        [
+          "Individual",
+          0.016
+        ]
+      ],
+      "features": [
+        [
+          "Zpeer_friends_deviant_t8",
+          0.262
+        ],
+        [
+          "ZDemograph_ChildAge_t8",
+          0.239
+        ],
+        [
+          "ZIndividual_ExternalizingProblems_t7",
+          0.155
+        ]
+      ]
+    }
+  }
+}
